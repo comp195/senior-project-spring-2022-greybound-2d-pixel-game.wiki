@@ -8,4 +8,4 @@ Version 3 for Standup - 3/28/2022
 [GB - V3.zip](https://github.com/comp195/senior-project-spring-2022-greybound-2d-pixel-game/files/8365887/GB.-.V3.zip)
 
 Version 4 for evaluation - 4/14/2022  
-https://github.com/comp195/senior-project-spring-2022-greybound-2d-pixel-game/tree/Version2/Greybound/Builds/MoreBuilds/Windows/x86
+[GB - V4.zip](https://github.com/comp195/senior-project-spring-2022-greybound-2d-pixel-game/tree/Version2/Greybound/Builds/MoreBuilds/Windows/x86/)
