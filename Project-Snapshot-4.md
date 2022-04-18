@@ -8,6 +8,7 @@ Completed Activities:
 * Changed aiming animations and functionality
 * Saving now works properly
 * Collision and shooting bug fixed
+* Main menu music
 
 Activities Behind Schedule:  
 * Level 2
