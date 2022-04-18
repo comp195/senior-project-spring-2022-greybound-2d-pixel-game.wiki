@@ -24,6 +24,11 @@ Snapshot goals:
 Challenges and Concerns:  
 * GitHub merging
 
+Test Plans:  
+Evaluation on the first few days of May.  
+Looking for bug fixes and user input of gameplay.  
+Results would be fixing the bugs and taking user input into consideration.  
+
 Gantt Chart: 
 [Gantt_Chart.Senior.Project.xlsx](https://github.com/comp195/senior-project-spring-2022-greybound-2d-pixel-game/files/8503867/Gantt_Chart.Senior.Project.xlsx)
 
