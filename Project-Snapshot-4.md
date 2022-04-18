@@ -9,6 +9,7 @@ Completed Activities:
 * Saving now works properly
 * Collision and shooting bug fixed
 * Main menu music
+* Introduction to story
 
 Activities Behind Schedule:  
 * Level 2
