@@ -14,3 +14,4 @@ Version 5 for Standup - 4/18/2022
 [GB - V5.zip](https://github.com/comp195/senior-project-spring-2022-greybound-2d-pixel-game/blob/Version2/Greybound/Builds/MoreBuilds/Windows/x86/GB%20-%20V5.zip)
 
 Version 6 for Standup - 4/25/2022  
+[GB - V6.zip](https://github.com/comp195/senior-project-spring-2022-greybound-2d-pixel-game/blob/Version2/Greybound/Builds/MoreBuilds/Windows/x86/GB%20-%20V6.zip)
